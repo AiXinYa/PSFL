@@ -1,12 +1,11 @@
-# PSFL CPU experiments — dependencies
-# Install CPU-only torch (no CUDA needed). On most platforms:
-#   pip install torch --index-url https://download.pytorch.org/whl/cpu
-# then:
-#   pip install -r requirements.txt
+# PSFL experiments — dependencies
 #
-# Versions below are what the script was tested against; newer minor
-# versions are generally fine.
+# Install torch separately to pick CPU or GPU build:
+#   CPU : pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   GPU : pip install torch --index-url https://download.pytorch.org/whl/cu121
+#         (match the cuXXX tag to your CUDA driver)
+# then: pip install -r requirements.txt
 
 numpy>=1.24
-torch>=2.0          # CPU build is sufficient
-matplotlib>=3.6     # optional, only used to emit PNG plots
+torch>=2.0          # CPU or CUDA build
+matplotlib>=3.6     # optional, only for PNG plots
